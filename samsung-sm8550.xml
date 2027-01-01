@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <remote name="samsung-sm8550-overcast302" fetch="https://github.com/samsung-sm8550-overcast302/" />
+
+    <project name="android_device_samsung_dm3q" path="device/samsung/dm3q" remote="samsung-sm8550-overcast302" revision="seventeen"/>
+    <project name="android_device_samsung_dm1q" path="device/samsung/dm1q" remote="samsung-sm8550-overcast302" revision="seventeen"/>
+    <project name="android_device_samsung_dm2q" path="device/samsung/dm2q" remote="samsung-sm8550-overcast302" revision="seventeen"/>
+    <project name="android_device_samsung_sm8550-common" path="device/samsung/sm8550-common" remote="samsung-sm8550-overcast302" revision="seventeen"/>
+    <project name="android_hardware_samsung" path="hardware/samsung" remote="samsung-sm8550-overcast302" revision="seventeen"/>
+
+    <project name="android_kernel_samsung_sm8550" path="kernel/samsung/sm8550" remote="samsung-sm8550-overcast302" revision="seventeen"/>
+    <project name="android_kernel_samsung_sm8550-devicetrees" path="kernel/samsung/sm8550-devicetrees" remote="samsung-sm8550-overcast302" revision="seventeen"/>
+    <project name="android_kernel_samsung_sm8550-modules" path="kernel/samsung/sm8550-modules" remote="samsung-sm8550-overcast302" revision="seventeen"/>
+    <project name="android_hardware_lineage_generic-ims" path="hardware/lineage/generic-ims" remote="samsung-sm8550-overcast302" revision="seventeen"/>
+
+    <project name="proprietary_vendor_samsung_dm3q" path="vendor/samsung/dm3q" remote="samsung-sm8550-overcast302" revision="seventeen" clone-depth="1"/>
+    <project name="proprietary_vendor_samsung_dm1q" path="vendor/samsung/dm1q" remote="samsung-sm8550-overcast302" revision="seventeen" clone-depth="1"/>
+    <project name="proprietary_vendor_samsung_dm2q" path="vendor/samsung/dm2q" remote="samsung-sm8550-overcast302" revision="seventeen" clone-depth="1"/>
+    <project name="proprietary_vendor_samsung_sm8550-common" path="vendor/samsung/sm8550-common" remote="samsung-sm8550-overcast302" revision="seventeen" clone-depth="1"/>
+
+    <remove-project name="platform/packages/modules/ImsMedia" />
+    <project name="android_packages_modules_ImsMedia" path="packages/modules/ImsMedia" remote="samsung-sm8550-overcast302" revision="seventeen"/>
+
+    <project name="OpenEUICC" path="packages/apps/OpenEUICC" remote="samsung-sm8550-overcast302" revision="seventeen"/>
+    <project name="android_prebuilts_openeuicc-deps" path="prebuilts/openeuicc-deps" remote="samsung-sm8550-overcast302" revision="seventeen"/>
+
+</manifest>
